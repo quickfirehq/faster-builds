@@ -263,9 +263,15 @@ prints the same report for scripts and coding agents. To have an agent check the
 > change only the Debug configuration: in the `.xcconfig` file if the project sets that setting there, otherwise
 > in the target's build settings in `project.pbxproj`. For CocoaPods targets, change the Podfile's `post_install`
 > hook instead of the Pods project. Don't touch Release. Time the same build before and after with
-> `time-build.sh`. Swift packages keep their own settings and aren't
-checked. What each setting does, and the value it should have, is in
-[the debug build settings that decide how long you wait](https://quickfirebuild.com/blog/debug-build-settings/).
+> `time-build.sh`.
+
+Swift packages keep their own settings and aren't checked. What each setting does, and the value it should have,
+is in [the debug build settings that decide how long you wait](https://quickfirebuild.com/blog/debug-build-settings/).
+
+To check without cloning this repo, use the
+[build settings checker](https://quickfirebuild.com/tools/build-settings-checker/): it runs the same checks in your
+browser. You run one command that copies your settings and project files, paste the result, and get the same
+report. Nothing is uploaded.
 
 ## What this won't show you
 
